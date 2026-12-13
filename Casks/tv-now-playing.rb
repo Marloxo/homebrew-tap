@@ -1,8 +1,8 @@
 cask "tv-now-playing" do
-  version "1.0.1"
-  sha256 "e254271b152dec82f0ee2412a057dcd3328a2825cc283a1eca3af2328aabba04"
+  version "1.0.2"
+  sha256 "a87002d10dc8f40797758c65f4aec63690f1e341597610cd0c32c12e71f0e754"
 
-  url "https://github.com/Marloxo/tv-now-playing/releases/download/v#{version}/TV-Now-Playing-#{version}.zip"
+  url "https://github.com/Marloxo/tv-now-playing/releases/download/v#{version}/TV-Now-Playing.dmg"
   name "TV Now Playing"
   desc "Show and control what an Android TV is playing in the Mac's notch"
   homepage "https://github.com/Marloxo/tv-now-playing"
@@ -16,7 +16,7 @@ cask "tv-now-playing" do
   depends_on macos: :golden_gate
   depends_on cask: "android-platform-tools"
 
-  app "TV-Now-Playing-#{version}/TV Now Playing.app"
+  app "TV Now Playing.app"
 
   postflight_steps do
     # The app is ad-hoc signed, not notarized: Gatekeeper refuses a quarantined copy.
