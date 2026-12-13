@@ -22,12 +22,8 @@ cask "glowlid" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Glowlid.app"], must_succeed: false
   end
 
-  # The optional lid-logo root script and its sudoers rule (see enable-logo.sh); Homebrew asks for sudo only if they exist.
-  uninstall quit:   "dev.glowlid",
-            delete: [
-              "/usr/local/sbin/glowlid-logo",
-              "/etc/sudoers.d/glowlid-logo",
-            ]
+  uninstall quit: "dev.glowlid"
+
 
   caveats <<~EOS
     Open Glowlid once: open -a Glowlid. It then starts by itself at every login.
