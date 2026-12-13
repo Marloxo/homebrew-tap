@@ -1,6 +1,6 @@
 cask "tv-now-playing" do
-  version "1.0.2"
-  sha256 "237283c49fc86904e8b11a7ae9f23b22c27d97a7c155276a2d56d81c3a9c2f1d"
+  version "1.0.3"
+  sha256 "98a4a57ce1373fb4fb3995fd3c35b2aaed2181b67383ffb9e561f687f3bcbe59"
 
   url "https://github.com/Marloxo/tv-now-playing/releases/download/v#{version}/TV-Now-Playing.dmg"
   name "TV Now Playing"
