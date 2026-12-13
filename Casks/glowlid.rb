@@ -1,6 +1,6 @@
 cask "glowlid" do
-  version "1.0.0"
-  sha256 "ac00a95841b68c047d759d08881f6bf37322ec87b6d8fec85bbb7381b5a808a2"
+  version "1.0.1"
+  sha256 "2e85d557cb889f19caaffc9adabd2b3b9c1c6f6b24412c9c03bb2b4f3a66c626"
 
   url "https://github.com/Marloxo/glowlid/releases/download/v#{version}/Glowlid.dmg"
   name "Glowlid"
